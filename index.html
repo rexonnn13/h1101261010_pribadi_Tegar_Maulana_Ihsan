@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b20">
+  <title>My Galaxy | Portofolio Mahasiswa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <div class="nebula nebula-one"></div>
+  <div class="nebula nebula-two"></div>
+  <div class="meteor meteor-one"></div>
+  <div class="meteor meteor-two"></div>
+  <div class="meteor meteor-three"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Kembali ke beranda"><span class="brand-mark">✦</span> MY<span>GALAXY</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="active">Beranda</a>
+      <a href="#about">Tentang</a>
+      <a href="#catalog">Materi</a>
+      <a href="#contact">Kontak</a>
+    </nav>
+    <div class="top-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Ganti tema" title="Ganti tema">☀</button>
+      <button class="menu-btn" id="menuToggle" aria-label="Buka navigasi">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <div class="hero-profile-photo" aria-label="Foto profil Tegar Maulana Ihsan">
+          <img src="assets/profile.jpg" alt="Foto profil Tegar Maulana Ihsan">
+          <div class="photo-overlay"><span>MY PROFILE • 2026</span></div>
+        </div>
+        <div class="eyebrow"><span class="pulse-dot"></span> PERSONAL SPACE • STUDENT PORTFOLIO</div>
+        <p class="hero-kicker">Halo, penjelajah!</p>
+        <h1>Menjelajahi ide,<br>menembus <span class="gradient-text">galaksi.</span></h1>
+        <p class="hero-description">Selamat datang di ruang digital saya. Di sini kamu bisa mengenal saya, melihat perjalanan belajar, dan menjelajahi kumpulan materi yang saya susun.</p>
+        <div class="hero-buttons">
+          <a class="primary-btn" href="#catalog">Jelajahi Materi <span>↗</span></a>
+          <a class="text-btn" href="#about">Kenali Saya <span>↓</span></a>
+        </div>
+        <div class="hero-meta"><span>✧</span> A small universe of my ideas <span class="meta-line"></span> 2026</div>
+      </div>
+      <div class="solar-scene" aria-label="Ilustrasi planet dan orbit">
+        <div class="orbit orbit-a"><div class="orbit-planet planet-small"></div></div>
+        <div class="orbit orbit-b"><div class="orbit-planet planet-tiny"></div></div>
+        <div class="orbit orbit-c"></div>
+        <div class="planet planet-main"><div class="planet-ring"></div><div class="planet-shade"></div></div>
+        <span class="scene-star star-a">✦</span><span class="scene-star star-b">✧</span><span class="scene-star star-c">✦</span>
+        <div class="scene-label"><span class="label-dot"></span> MY UNIVERSE</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">01 / WHO AM I</p>
+        <h2>Profil <span class="gradient-text">Penjelajah</span></h2>
+        <p>Sedikit cerita tentang orang di balik ruang digital ini.</p>
+      </div>
+      <div class="about-grid">
+        <div class="profile-card glass-card">
+          <div class="avatar-wrap"><div class="avatar"><img src="assets/profile.jpg" alt="Tegar Maulana Ihsan"></div><span class="avatar-orbit"></span></div>
+          <div class="status-pill static"><i></i><span id="learningLabel">OPEN TO LEARN</span></div>
+          <p class="learning-static">Actively exploring • Terbuka untuk belajar hal baru dan berkolaborasi.</p>
+          <h3>Tegar Maulana Ihsan</h3>
+          <p class="muted">Mahasiswa • Sistem Informasi</p>
+          <div class="profile-divider"></div>
+          <div class="profile-detail"><span>⌖</span><div><small>Asal</small><strong>Natuna</strong></div></div>
+          <div class="profile-detail"><span>✉</span><div><small>Email</small><strong>h1101261010@student.untan.ac.id</strong></div></div>
+          <div class="profile-detail"><span>◎</span><div><small>Fakultas</small><strong>Matematika dan Ilmu Pengetahuan Alam</strong></div></div>
+        </div>
+        <div class="bio-content">
+          <div class="bio-note"><span class="quote-mark">“</span><p>Saya percaya setiap hal besar berawal dari rasa ingin tahu dan keberanian untuk mencoba hal baru.</p></div>
+          <h3>Tentang Saya</h3>
+          <p class="muted">Halo aku Tegar Maulana Ihsan, seorang mahasiswa Sistem Informasi di Universitas Tanjungpura. Saya tertarik dengan teknologi informasi dan pengembangan perangkat lunak.</p>
+          <div class="skill-list">
+            <span>✧ Data Analysis</span><span>✧ Web Development</span><span>✧ Music</span><span>✧ Gaming</span>
+          </div>
+          <a class="inline-link" href="#contact">Terhubung dengan saya <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section catalog-section" id="catalog">
+      <div class="section-heading">
+        <p class="eyebrow">02 / KNOWLEDGE CONSTELLATION</p>
+        <h2>Katalog <span class="gradient-text">Materi</span></h2>
+        <p>Jelajahi dua hari perjalanan. Setiap hari memiliki dua planet pengetahuan dengan cerita dan komunikator masing-masing.</p>
+      </div>
+
+      <div class="day-switcher" role="tablist" aria-label="Pilih hari materi">
+        <button class="day-tab active" data-day="1" role="tab" aria-selected="true"><span>DAY 01 / 11 oct</span><strong>PARTISI I</strong><small>2 planet pengetahuan</small></button>
+        <button class="day-tab" data-day="2" role="tab" aria-selected="false"><span>DAY 02 / 25 oct</span><strong>PARTISI II</strong><small>2 planet pengetahuan</small></button>
+      </div>
+
+      <div class="day-panel active" data-day="1" role="tabpanel">
+        <div class="journey-line"><span></span><p>JOURNEY • MEMULAI EKSPEDISI</p><span></span></div>
+        <div class="catalog-grid">
+          <article class="material-card glass-card" style="--planet-color:#8e7bff;--delay:0s">
+            <div class="card-top"><span class="material-number">01</span><span class="planet-icon"><span class="catalog-planet"></span><span class="catalog-moon"></span></span></div>
+            <p class="card-category">DAY 01 / PLANET 01</p><h3>Cerita Tentang HMSI</h3><p class="presenter-name">Komunikator: <strong>Nabil Nur Fauzan & Syukri Mar-am, S.Kom</strong></p>
+            <p class="card-description">Apa itu Himpunan Mahasiswa Sistem Informasi?</p>
+            <button class="read-link" data-material="0">Jelajahi planet <span>↗</span></button>
+          </article>
+          <article class="material-card glass-card" style="--planet-color:#f79f4d;--delay:.1s">
+            <div class="card-top"><span class="material-number">02</span><span class="planet-icon"><span class="catalog-planet"></span><span class="catalog-moon"></span></span></div>
+            <p class="card-category">DAY 01 / PLANET 02</p><h3>Sistem Informasi</h3><p class="presenter-name">Komunikator: <strong>Devi Gusmita, S.Kom., M.Kom.</strong></p>
+            <p class="card-description">Pengantar tentang sistem informasi dan perannya dalam dunia pendidikan dan Etika ketika Menghubungi dosen.</p>
+            <button class="read-link" data-material="1">Jelajahi planet <span>↗</span></button>
+          </article>
+        </div>
+      </div>
+
+      <div class="day-panel" data-day="2" role="tabpanel" hidden>
+        <div class="journey-line"><span></span><p>JOURNEY 02 • MENUJU ORBIT BERIKUTNYA</p><span></span></div>
+        <div class="catalog-grid">
+          <article class="material-card glass-card" style="--planet-color:#44bae4;--delay:0s">
+            <div class="card-top"><span class="material-number">03</span><span class="planet-icon"><span class="catalog-planet"></span><span class="catalog-moon"></span></span></div>
+            <p class="card-category">DAY 02 / PLANET 03</p><h3>Pentingnya Public Speaking</h3><p class="presenter-name">Komunikator: <strong>Irwansyah, S.Sos., CPSP</strong></p>
+            <p class="card-description">Public Speaking adalah Fondasi dari komunikasi yang efektif.</p>
+            <button class="read-link" data-material="2">Jelajahi planet <span>↗</span></button>
+          </article>
+          <article class="material-card glass-card" style="--planet-color:#ffd391;--delay:.1s">
+            <div class="card-top"><span class="material-number">04</span><span class="planet-icon"><span class="catalog-planet"></span><span class="catalog-moon"></span></span></div>
+            <p class="card-category">DAY 02 / PLANET 04</p><h3>Psikologi - Kompas Diri</h3><p class="presenter-name">Komunikator: <strong>Fitri Fazrika Sari, M.Psi., Psikolog</strong></p>
+            <p class="card-description">Psikologi adalah ilmu yang mempelajari perilaku dan fungsi mental manusia.</p>
+            <button class="read-link" data-material="3">Jelajahi planet <span>↗</span></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-panel glass-card">
+        <div><p class="eyebrow">03 / MAKE A CONNECTION</p><h2>Sampai jumpa di<br><span class="gradient-text">orbit berikutnya.</span></h2><p class="muted">Punya ide, pertanyaan, atau ingin berkolaborasi? Kirim pesan melalui kontak di bawah ini.</p></div>
+        <div class="contact-links">
+          <a href="mailto:h1101261010@student.untan.ac.id">✉ <span>h1101261010@student.untan.ac.id</span> ↗</a>
+          <a href="https://www.instagram.com/itstegarm?bqrl=MTNsa29oNzd6MGJ3ag==/" target="_blank" rel="noreferrer">◎ <span>Instagram</span> ↗</a>
+          <a href="https://id.linkedin.com/in/tegar-maulana-ihsan-523a27421" target="_blank" rel="noreferrer">in <span>LinkedIn</span> ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">✦</span> MY<span>GALAXY</span></a><p>Made with curiosity, somewhere in the universe. © <span id="year"></span></p><a href="#home" class="back-top">BACK TO TOP ↑</a></footer>
+
+  <button class="music-reopen" id="musicReopen" type="button" aria-label="Tampilkan pemutar musik" title="Tampilkan pemutar musik">♫</button>
+  <div class="music-player glass-card" id="musicPlayer">
+    <div class="music-disc" id="musicDisc">♫</div>
+    <div class="music-info"><strong id="trackName">Your space soundtrack</strong><small id="trackStatus">Interstellar Focus • Your soundtrack</small></div>
+    <button class="music-control music-hide" id="musicHide" aria-label="Sembunyikan pemutar musik" title="Sembunyikan">×</button>
+    <button class="music-control" id="musicPlay" aria-label="Putar musik" title="Putar / jeda">▶</button>
+    <audio id="audio" loop preload="auto"></audio>
+  </div>
+
+  <div class="modal" id="materialModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <article class="modal-content glass-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" data-close aria-label="Tutup">×</button>
+      <div class="planet-travel" id="modalPlanet"><span></span></div>
+      <p class="eyebrow" id="modalEyebrow">DAY 01 / PLANET 01</p>
+      <h2 id="modalTitle">Judul Materi</h2>
+      <p class="modal-presenter" id="modalPresenter">Pemateri: Nama Pemateri</p>
+      <div class="modal-divider"></div>
+      <div class="narrative-body" id="modalBody"></div>
+      <p class="modal-hint">Kamu sedang menjelajahi satu planet pengetahuan. Gunakan tombol × atau tekan Escape untuk kembali ke katalog.</p>
+    </article>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
